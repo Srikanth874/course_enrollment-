@@ -1,0 +1,10 @@
+# Environment variables (contains secret Supabase keys)
+.env
+.env.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
